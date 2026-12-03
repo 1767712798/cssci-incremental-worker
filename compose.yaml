@@ -1,0 +1,12 @@
+services:
+  worker:
+    build: .
+    volumes:
+      - journal_data:/data
+      - ./input:/app/input:ro
+    command: ["--data", "/data"]
+    init: true
+    shm_size: 256m
+
+volumes:
+  journal_data:

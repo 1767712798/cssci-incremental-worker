@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+data/
+model-results/
+*.sqlite3*
+*.pdf
+*.zip
+~$*.xlsx
